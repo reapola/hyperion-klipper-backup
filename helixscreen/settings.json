@@ -11,9 +11,9 @@
     "glass_effects": true,
     "glass_probe": {
       "board": "egl/4c/100bm/400x1280/32bpp",
-      "frame_ms": 5.948881,
-      "passed": true,
-      "version": "1.1.0-rc.1 (5304009)"
+      "frame_ms": 6.140533,
+      "passed": false,
+      "version": "1.1.0-rc.2 (15ac1db)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -316,7 +316,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-11-12T16:28:32Z"
+          "timestamp": "2026-11-17T23:44:54Z"
         },
         "optional": [
           "controller_fan casefans"
