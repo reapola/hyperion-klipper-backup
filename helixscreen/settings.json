@@ -1,6 +1,6 @@
 {
   "active_printer_id": "default",
-  "config_version": 34,
+  "config_version": 35,
   "dark_mode": true,
   "display": {
     "bed_mesh_render_mode": 0,
@@ -28,7 +28,7 @@
       }
     },
     "screensaver_type": "fireworks",
-    "sleep_sec": 1200
+    "sleep_sec": 3600
   },
   "gcode_viewer": {
     "tube_sides": 4
@@ -316,7 +316,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-11-17T23:44:54Z"
+          "timestamp": "2026-11-29T15:37:13Z"
         },
         "optional": [
           "controller_fan casefans"
@@ -506,8 +506,8 @@
   },
   "ui": {},
   "update": {
-    "channel": 1,
-    "moonraker_channel": "beta"
+    "channel": 0,
+    "moonraker_channel": "stable"
   },
   "wizard_completed": true
 }
