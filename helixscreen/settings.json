@@ -7,6 +7,11 @@
     "dim_brightness": 30,
     "dim_sec": 600,
     "drm_device": "",
+    "gcode_3d_rate": {
+      "board": "unknown/4c/100bm/400x1280/32bpp",
+      "rate": 41180.0078125,
+      "version": "1.1.1 (334379d)"
+    },
     "gcode_render_mode": 0,
     "glass_effects": true,
     "glass_probe": {
@@ -316,7 +321,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-11-29T16:55:15Z"
+          "timestamp": "2026-11-29T16:57:41Z"
         },
         "optional": [
           "controller_fan casefans"
