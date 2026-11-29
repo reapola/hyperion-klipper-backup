@@ -252,7 +252,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"K3_Shelf_Feet_0.25mm_TPU_1h52m_25g.gcode\",\"job_id\":\"000203\",\"object_height\":5.0,\"start_time\":1794473722.654835}",
+        "last_occupied": "{\"filename\":\"K3_Gutter_Hook_0.25mm_ASA-DIAMOND_1h20m_58g.gcode\",\"job_id\":\"000204\",\"object_height\":13.0,\"start_time\":1795971263.3222945}",
         "outlines": "{\"filename\":\"K3_Shelf_Feet_0.25mm_TPU_1h52m_25g.gcode\",\"objects\":[[[69.5,110.0],[145.5,110.0],[145.5,140.0],[69.5,140.0],[69.5,110.0]],[[69.5,75.0],[145.5,75.0],[145.5,105.0],[69.5,105.0],[69.5,75.0]],[[69.5,40.0],[145.5,40.0],[145.5,70.0],[69.5,70.0],[69.5,40.0]],[[34.5,108.0],[34.5,52.0],[64.5,52.0],[64.5,128.0],[34.5,128.0],[34.5,108.0]]]}"
       },
       "default_macros": {
@@ -316,7 +316,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-11-29T15:38:48Z"
+          "timestamp": "2026-11-29T16:55:15Z"
         },
         "optional": [
           "controller_fan casefans"
