@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "status": "restarted",
+  "service": "moonraker.service",
+  "config": "/home/reapola/printer_data/config/moonraker.conf",
+  "instance": "8fb8327db3f91e76",
+  "registration_sha256": "f8390b4b5d9a88568ea7a14078dcf3840b71dacc20c1f70fa5b904d4bfb92122",
+  "process": {
+    "pid": 2816,
+    "start_time": "7055",
+    "service": "moonraker.service",
+    "service_scope": "system"
+  }
+}
