@@ -321,7 +321,7 @@
             "temperature_sensor Octopus",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-12-01T22:42:17Z"
+          "timestamp": "2026-12-01T22:47:24Z"
         },
         "optional": [
           "controller_fan casefans"
